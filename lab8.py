@@ -38,6 +38,7 @@ def solve_graphic(c, A, b, constraints_names, x1_lim, x2_lim, title):
     plt.title(title)
     plt.legend()
     plt.grid(True)
+    plt.savefig(title+".png", dpi=150)
     plt.show()
     
     return x1_opt, x2_opt, f_opt
@@ -63,7 +64,7 @@ A1 = np.array([
 b1 = [15, 50, 9, 4]
 names1 = ["I (сухое молоко)", "II (цельное молоко)", "III (сахар)", "IV (спрос)"]
 
-x1, x2, f = solve_graphic(c1, A1, b1, names1, 6, 8, "Задача 1: производство мороженого и сгущенки")
+x1, x2, f = solve_graphic(c1, A1, b1, names1, 6, 8, "Задача 1")
 
 
 # ============================================================
@@ -84,4 +85,4 @@ A2 = np.array([
 b2 = [40, 60, 371.4]
 names2 = ["I (древесина 1)", "II (древесина 2)", "III (трудоемкость)"]
 
-x1, x2, f = solve_graphic(c2, A2, b2, names2, 250, 250, "Задача 2: производство столов и шкафов")
+x1, x2, f = solve_graphic(c2, A2, b2, names2, 250, 250, "Задача 2")
