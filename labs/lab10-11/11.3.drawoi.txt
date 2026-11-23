@@ -3,12 +3,12 @@
     <mxCell id="0"/>
     <mxCell id="1" parent="0"/>
     
-    <!-- Корень: исследовать или нет -->
+    <!-- Корень -->
     <mxCell id="root" value="Заказывать&#10;исследование?" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1" vertex="1" parent="1">
       <mxGeometry x="40" y="300" width="120" height="60" as="geometry"/>
     </mxCell>
     
-    <!-- Ветка: Без исследования -->
+    <!-- Без исследования -->
     <mxCell id="nores" value="Без исследования&#10;(0 руб.)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12" vertex="1" parent="1">
       <mxGeometry x="240" y="80" width="140" height="50" as="geometry"/>
     </mxCell>
@@ -16,7 +16,6 @@
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     
-    <!-- Без исследования: случай -->
     <mxCell id="chance_nores" value="Состояние&#10;рынка" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12" vertex="1" parent="1">
       <mxGeometry x="440" y="80" width="100" height="50" as="geometry"/>
     </mxCell>
@@ -24,26 +23,25 @@
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     
-    <!-- Исходы без исследования -->
-    <mxCell id="nores_a" value="Благоприятный&#10;p=0.6&#10;Выигрыш: 60 000" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11" vertex="1" parent="1">
-      <mxGeometry x="620" y="20" width="140" height="50" as="geometry"/>
+    <mxCell id="nores_a" value="Благоприятный&#10;p=0.6&#10;60 000" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11" vertex="1" parent="1">
+      <mxGeometry x="620" y="20" width="120" height="50" as="geometry"/>
     </mxCell>
     <mxCell id="e3" value="0.6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11" edge="1" parent="1" source="chance_nores" target="nores_a">
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     
-    <mxCell id="nores_b" value="Неблагоприятный&#10;p=0.4&#10;Выигрыш: -65 000" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11" vertex="1" parent="1">
-      <mxGeometry x="620" y="90" width="140" height="50" as="geometry"/>
+    <mxCell id="nores_b" value="Неблагоприятный&#10;p=0.4&#10;-65 000" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11" vertex="1" parent="1">
+      <mxGeometry x="620" y="90" width="120" height="50" as="geometry"/>
     </mxCell>
     <mxCell id="e4" value="0.4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11" edge="1" parent="1" source="chance_nores" target="nores_b">
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     
-    <mxCell id="odo_nores" value="ОДО = 4 000" style="text;html=1;fontSize=11;fontStyle=1;fillColor=#ffe6cc;strokeColor=#d79b00;rounded=1;" vertex="1" parent="1">
+    <mxCell id="odo_nores" value="ОДО = 10 000" style="text;html=1;fontSize=11;fontStyle=1;fillColor=#ffe6cc;strokeColor=#d79b00;rounded=1;" vertex="1" parent="1">
       <mxGeometry x="440" y="140" width="100" height="25" as="geometry"/>
     </mxCell>
     
-    <!-- Ветка: С исследованием -->
+    <!-- С исследованием -->
     <mxCell id="res" value="С исследованием&#10;(-13 000 руб.)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12" vertex="1" parent="1">
       <mxGeometry x="240" y="480" width="140" height="50" as="geometry"/>
     </mxCell>
@@ -67,9 +65,9 @@
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     
-    <!-- При благоприятном прогнозе: большая мастерская -->
-    <mxCell id="fg_big" value="Большая&#10;мастерская" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11" vertex="1" parent="1">
-      <mxGeometry x="620" y="340" width="120" height="40" as="geometry"/>
+    <!-- При благоприятном прогнозе: Большая -->
+    <mxCell id="fg_big" value="Большая" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11" vertex="1" parent="1">
+      <mxGeometry x="620" y="340" width="100" height="40" as="geometry"/>
     </mxCell>
     <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="fg" target="fg_big">
       <mxGeometry relative="1" as="geometry"/>
@@ -82,9 +80,9 @@
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     
-    <!-- При благоприятном прогнозе: маленькая -->
-    <mxCell id="fg_small" value="Маленькая&#10;мастерская" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11" vertex="1" parent="1">
-      <mxGeometry x="620" y="420" width="120" height="40" as="geometry"/>
+    <!-- При благоприятном прогнозе: Маленькая -->
+    <mxCell id="fg_small" value="Маленькая" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11" vertex="1" parent="1">
+      <mxGeometry x="620" y="420" width="100" height="40" as="geometry"/>
     </mxCell>
     <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="fg" target="fg_small">
       <mxGeometry relative="1" as="geometry"/>
@@ -97,9 +95,9 @@
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     
-    <!-- При неблагоприятном прогнозе: большая -->
-    <mxCell id="fb_big" value="Большая&#10;мастерская" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11" vertex="1" parent="1">
-      <mxGeometry x="620" y="520" width="120" height="40" as="geometry"/>
+    <!-- При неблагоприятном прогнозе: Большая -->
+    <mxCell id="fb_big" value="Большая" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11" vertex="1" parent="1">
+      <mxGeometry x="620" y="520" width="100" height="40" as="geometry"/>
     </mxCell>
     <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="fb" target="fb_big">
       <mxGeometry relative="1" as="geometry"/>
@@ -112,9 +110,9 @@
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     
-    <!-- При неблагоприятном прогнозе: маленькая -->
-    <mxCell id="fb_small" value="Маленькая&#10;мастерская" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11" vertex="1" parent="1">
-      <mxGeometry x="620" y="600" width="120" height="40" as="geometry"/>
+    <!-- При неблагоприятном прогнозе: Маленькая -->
+    <mxCell id="fb_small" value="Маленькая" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11" vertex="1" parent="1">
+      <mxGeometry x="620" y="600" width="100" height="40" as="geometry"/>
     </mxCell>
     <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="fb" target="fb_small">
       <mxGeometry relative="1" as="geometry"/>
@@ -127,14 +125,14 @@
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     
-    <!-- Итоговое ОДО с исследованием -->
-    <mxCell id="odo_res" value="ОДО с исслед. =&#10;0.5×35 000 + 0.5×(-12 000) - 13 000&#10;= 5 000" style="text;html=1;fontSize=12;fontStyle=1;fillColor=#ffe6cc;strokeColor=#d79b00;rounded=1;whiteSpace=wrap" vertex="1" parent="1">
-      <mxGeometry x="440" y="660" width="240" height="50" as="geometry"/>
+    <!-- Итог -->
+    <mxCell id="odo_res" value="ОДО с исслед. =&#10;0.5×35 000 + 0.5×(-12 000) - 13 000&#10;= -1 500" style="text;html=1;fontSize=12;fontStyle=1;fillColor=#ffe6cc;strokeColor=#d79b00;rounded=1;whiteSpace=wrap" vertex="1" parent="1">
+      <mxGeometry x="440" y="660" width="260" height="50" as="geometry"/>
     </mxCell>
     
     <!-- Вывод -->
-    <mxCell id="final" value="ВЫВОД: Без исследования&#10;(ОДО 4 000 < 5 000? Нет,&#10;выбираем максимум)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;strokeWidth=2" vertex="1" parent="1">
-      <mxGeometry x="240" y="740" width="220" height="60" as="geometry"/>
+    <mxCell id="final" value="ВЫВОД: Исследование НЕ целесообразно&#10;(-1 500 < 10 000)&#10;Выбирать: Большую мастерскую" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;strokeWidth=2" vertex="1" parent="1">
+      <mxGeometry x="240" y="740" width="260" height="60" as="geometry"/>
     </mxCell>
     
   </root>
